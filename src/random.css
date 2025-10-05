@@ -1,0 +1,72 @@
+/* ------------------------------- */
+ /* Our Podcast styling */
+ /* ------------------------------*/
+
+ .our-podcast-heading{
+    font-size:50px ;
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+ }
+ .our-podcast-heading hr{
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    border: none;
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-bottom: 2rem;
+ }
+ .podcast-container{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 0rem;
+    margin-bottom: 3rem;
+    padding-top: 0%;
+    padding-bottom: 0%;
+    text-align: left;
+    /* border: 1px solid black; */
+}
+.podcast-left{
+    text-align: start ;
+    font-family: "PT Serif", Sans-serif;
+    font-size: 19px;
+    line-height: 1.5;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 5rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    /* border: 2px solid rgb(116, 143, 53); */
+    height: 19rem;
+}
+.podcast-left p{
+    margin-left: none;
+    margin-right: none;
+   
+}
+.podcast-left button{
+    background-color: #719059;
+    color:#eeeeee;
+    padding: 10px 20px;
+    margin-top: none;
+    border:none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.podcastImage{
+    height: 150px;
+    width: auto;
+    margin-right: 2rem;
+    margin-left: 0%;
+}
+.podcast-right{
+    padding-top: 1rem;
+    margin-top: 1rem;
+    margin-top: 0%;
+    margin-bottom: 20px;
+}

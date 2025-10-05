@@ -1,0 +1,113 @@
+/* ---------------------------- */
+/* NabBar Styling */
+/* ------------------------------ */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "PT Serif", Sans-serif;
+    list-style: none;
+    text-align: center;
+    padding: 20px 0px 20px 0px;
+    background-color: rgb(255, 254, 248);
+    color: aliceblue;
+}
+
+.navbar-list{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin-right: 8rem;
+}
+
+.navbar li{
+    list-style: none;
+    display: inline-block;
+}
+
+.navbar a{
+    text-decoration: none;
+    margin: 0 15px;
+    color: #7A7A7A;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.navbar a:hover{
+    color: #719059;
+}
+
+/* NavBar Logo */
+.navbar Logo{
+    display: flex;
+    align-items: center;
+    margin-right: 50px; /* Space between logo and nav items */
+    font-weight: 600; /* Semi-bold for logo text */
+}
+
+.logo-image {
+    height: 70px;
+    width: auto;
+    margin-left:100px;
+}
+
+{/* Navbar Section*/}
+
+            <div className="navbar">
+                <div className="navbar-logo">
+                    <img
+                        src={Logo}
+                        alt="Scafa Logo"
+                        className="logo-image" />
+                </div>
+                <ul className="navbar-list">
+                    <li><a href="#Home">HOME</a></li>
+                    <li
+                        className="about-list"
+                        onMouseEnter={() => setisAboutUsHovered(true)}
+                        onMouseLeave={() => setisAboutUsHovered(false)}
+                    >
+                        <a href="#About">ABOUT US</a>
+                        {isAboutUsHovered && (
+                            <div className="about-dropdown">
+                                <div className="dropdown-column">
+                                    <li><a href="/ABOUT SCAFA">ABOUT SCAFA</a></li>
+                                    <li><a href="#SCAFA PHILOSOPHY">SCAFA PHILOSOPHY</a></li>
+                                </div>
+                            </div>
+                        )}
+                    </li>
+                    <li
+                        className="service-list"
+                        onMouseEnter={() => setisServicesHovered(true)}
+                        onMouseLeave={() => setisServicesHovered(false)}
+                    >
+                        <a href="#Services">PROGRAM & SERVICES</a>
+                        {isServicesHovered && (
+                            <div className="service-dropdown">
+                                <div className="dropdown-column">
+                                    <li><a href="/PROFESSIONAL PROGRAMS">PROFESSIONAL PROGRAMS</a></li>
+                                    <li><a href="/MENU DEVELOPMENT & CONSULTATION">MENU DVELOPMENT & CONSULTATION</a></li>
+                                    <li><a href="/TEAM BUILDING ACTIVITY">TEAM BUILDING ACTIVITY</a></li>
+                                </div>
+                            </div>
+                        )}
+                    </li>
+                    <li
+                        className="ScafaLatest-list"
+                        onMouseEnter={() => setisScafaLatestHovered(true)}
+                        onMouseLeave={() => setisScafaLatestHovered(false)}
+                    >
+                        <a href="#Scafa Latest">SCAFA LATEST</a>
+                        {isScafaLatestHovered && (
+                            <div className="scafaLatest-dropdown">
+                                <div className="dropdown-column">
+                                    <li><a href="/CHEF'S DREAM">CHEF'S DREAM</a></li>
+                                    <li><a href="/FOOD VOGUE">FOOD VOGUE</a></li>
+                                </div>
+                            </div>
+                        )}
+                    </li>
+                    <li><a href="#COntact Us">CONTACT US</a></li>
+                </ul>
+            </div>
